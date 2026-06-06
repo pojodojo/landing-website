@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Smith</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #111;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.bio-card {
+    width: 100%;
+    max-width: 420px;
+    background: #f5f5f5;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* Cover Image */
+.cover {
+    height: 220px;
+    background:
+        url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200&auto=format&fit=crop")
+        center/cover;
+    position: relative;
+}
+
+/* Curved Bottom */
+.cover::after {
+    content: "";
+    position: absolute;
+    left: -10%;
+    bottom: -60px;
+    width: 120%;
+    height: 120px;
+    background: #f5f5f5;
+    border-radius: 50% 50% 0 0;
+}
+
+/* Profile Picture */
+.profile-pic {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 6px solid #fff;
+    overflow: hidden;
+    position: absolute;
+    bottom: -75px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    background: #ddd;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Main Content */
+.content {
+    text-align: center;
+    padding: 95px 25px 40px;
+}
+
+h1 {
+    color: #222;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+/* Blank space between profile and buttons */
+.section-space {
+    height: 50px;
+}
+
+/* Button Area */
+.link-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Main Buttons */
+.link-btn {
+    display: block;
+    text-decoration: none;
+    background: #222;
+    color: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.link-btn:hover {
+    background: #000;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .cover {
+        height: 180px;
+    }
+
+    .profile-pic {
+        width: 90px;
+        height: 90px;
+        bottom: -60px;
+    }
+
+    .content {
+        padding-top: 75px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .section-space {
+        height: 40px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="bio-card">
+
+    <div class="cover">
+
+        <div class="profile-pic">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+                 alt="John Smith">
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <h1>Andrés Jácome</h1>
+        <div class="subtitle">Diseñador Multimedia</div>
+
+        <div class="section-space"></div>
+
+        <div class="link-buttons">
+
+            <a class="link-btn"
+               href="https://www.blogger.com"
+               target="_blank">
+               Visit Blogspot
+            </a>
+
+            <a class="link-btn"
+               href="https://www.tumblr.com"
+               target="_blank">
+               Visit Tumblr
+            </a>
+
+            <!--
+            Add more buttons like this:
+
+            <a class="link-btn"
+               href="https://example.com"
+               target="_blank">
+               My New Link
+            </a>
+            -->
+
+        </div>
+
+        <div class="footer">
+            © John Smith
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
